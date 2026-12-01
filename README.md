@@ -42,7 +42,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="1170" height="832" alt="EDM EXP 1 SARAN" src="https://github.com/user-attachments/assets/64ea2066-c378-4f6d-8002-8a0b2d6277b4" />
+<img width="1170" height="832" alt="EDM EXP 1 SARAN" src="https://github.com/user-attachments/assets/5f0b311e-1fcd-46ee-8bac-19345dc16f0e" />
+
 
 
 ## RESULT
